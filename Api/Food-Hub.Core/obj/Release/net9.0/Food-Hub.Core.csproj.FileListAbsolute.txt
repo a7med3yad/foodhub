@@ -1,0 +1,15 @@
+D:\food-Hub-Backend\Food-Hub.Core\bin\Release\net9.0\Food-Hub.Core.deps.json
+D:\food-Hub-Backend\Food-Hub.Core\bin\Release\net9.0\Food-Hub.Core.runtimeconfig.json
+D:\food-Hub-Backend\Food-Hub.Core\bin\Release\net9.0\Food-Hub.Core.dll
+D:\food-Hub-Backend\Food-Hub.Core\bin\Release\net9.0\Food-Hub.Core.pdb
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\Food-Hub.Core.csproj.AssemblyReference.cache
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\Food-Hub.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\Food-Hub.Core.AssemblyInfoInputs.cache
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\Food-Hub.Core.AssemblyInfo.cs
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\Food-Hub.Core.csproj.CoreCompileInputs.cache
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\Food-Hub.Core.sourcelink.json
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\Food-Hub.Core.dll
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\refint\Food-Hub.Core.dll
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\Food-Hub.Core.pdb
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\Food-Hub.Core.genruntimeconfig.cache
+D:\food-Hub-Backend\Food-Hub.Core\obj\Release\net9.0\ref\Food-Hub.Core.dll
